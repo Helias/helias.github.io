@@ -139,7 +139,7 @@ export default function DetailDialog({
       {navButton('previous', outsideNavClasses)}
 
       <div className="flex min-w-0 w-full max-w-4xl max-h-full flex-col border border-gray-500 bg-gray-800 text-white shadow-2xl">
-        <div className="flex shrink-0 items-start gap-3 border-b border-gray-600 px-4 py-3 sm:px-6 sm:py-4">
+        <div className="flex shrink-0 items-start gap-3 border-b border-gray-600 px-5 py-4 md:px-8 md:py-6 lg:px-12">
           <h2 id={titleId} className="flex-1 text-lg sm:text-xl leading-snug">
             {title}
           </h2>
@@ -162,7 +162,7 @@ export default function DetailDialog({
           ref={bodyRef}
           onTouchStart={handleTouchStart}
           onTouchEnd={handleTouchEnd}
-          className="flex min-h-0 flex-col gap-4 overflow-y-auto overscroll-contain p-4 sm:p-6"
+          className="flex min-h-0 flex-col overflow-y-auto overscroll-contain gap-6 p-5 md:p-8 lg:p-12"
         >
           <div className={imageClassName}>
             <img
