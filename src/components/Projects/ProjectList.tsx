@@ -142,6 +142,16 @@ export const ProjectList: ProjectProps[] = [
   {
     prefix: '🤝 Opensource:',
     title:
+      'ngx-pdf-viewer, Angular PDF viewer with pinch-to-zoom and mouse-wheel zoom, maintained continuation of ng2-pdf-viewer',
+    // description: 'description',
+    image: 'projects/ngx-pdf-viewer.png',
+    skills: ['angular', 'typescript', 'rxjs', 'playwright', 'githubactions'],
+    github: 'https://github.com/Helias/ngx-pdf-viewer',
+    website: 'https://www.npmjs.com/package/@helias32/ngx-pdf-viewer',
+  },
+  {
+    prefix: '🤝 Opensource:',
+    title:
       'ai-notify, plays a sound when an AI coding agent finishes or needs attention while its terminal is unfocused',
     // description: 'description',
     image: 'projects/ai-notify.jpeg',

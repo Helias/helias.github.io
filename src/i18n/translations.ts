@@ -265,6 +265,8 @@ const it: Dictionary = {
   '🇮🇹 Panel:': '🇮🇹 Panel:',
 
   // Project titles
+  'ngx-pdf-viewer, Angular PDF viewer with pinch-to-zoom and mouse-wheel zoom, maintained continuation of ng2-pdf-viewer':
+    'ngx-pdf-viewer, visualizzatore PDF per Angular con zoom a pizzico e zoom con la rotellina del mouse, continuazione mantenuta di ng2-pdf-viewer',
   'ai-notify, plays a sound when an AI coding agent finishes or needs attention while its terminal is unfocused':
     'ai-notify, riproduce un suono quando un agente di coding AI termina o richiede attenzione mentre il suo terminale non è attivo',
   'agent-toolkit, minimalistic skills and rules for AI coding agents':
