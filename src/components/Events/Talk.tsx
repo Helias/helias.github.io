@@ -34,7 +34,7 @@ export function TalkLinks({
   const { t } = useTranslation();
 
   return (
-    <div className={`text-white text-center ${className}`}>
+    <div className={`text-center ${className}`}>
       {slides && (
         <a href={slides} target="_blank" className="hover:text-gray-400">
           <DescriptionIcon className="align-top" />
@@ -103,7 +103,7 @@ export default function Talk({
         <ZoomInIcon className="absolute right-1 bottom-1 rounded-full bg-black/60 p-1 text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100" />
       </button>
 
-      <TalkLinks {...links} className="mt-2" />
+      <TalkLinks {...links} className="mt-2 text-white" />
     </div>
   );
 }

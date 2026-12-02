@@ -249,7 +249,7 @@ export default function Events(): JSX.Element {
           {selectedTalk.description && (
             <p className="whitespace-pre-line">{t(selectedTalk.description)}</p>
           )}
-          <TalkLinks {...selectedTalk} />
+          <TalkLinks {...selectedTalk} className="[&_a:hover]:text-red-700" />
         </DetailDialog>
       )}
     </div>

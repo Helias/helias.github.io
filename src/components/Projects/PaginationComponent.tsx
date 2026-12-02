@@ -162,7 +162,9 @@ const PaginationComponent = ({
           imageAlt={t(selectedProject.title)}
           imageClassName={imageBackground(selectedProject.customClass)}
         >
-          {selectedProject.date && <p className="text-gray-300">{selectedProject.date}</p>}
+          {selectedProject.date && (
+            <p className="font-semibold text-gray-700">{selectedProject.date}</p>
+          )}
           {selectedProject.description && (
             <p className="whitespace-pre-line">{t(selectedProject.description)}</p>
           )}
@@ -170,7 +172,7 @@ const PaginationComponent = ({
             {selectedProject.skills.map((skill) => (
               <li
                 key={skill}
-                className="inline-flex items-center gap-2 rounded bg-white px-2 py-1 text-gray-800"
+                className="inline-flex items-center gap-2 rounded border border-gray-300 bg-gray-50 px-2 py-1 text-gray-800"
               >
                 {getIcon(skill, false, 'inline-block w-5 h-5 mt-0!', 'text-xl mt-0!')}
                 {SKILL_LABELS[skill] ?? skill}

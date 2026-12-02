@@ -162,17 +162,21 @@ export default function DetailDialog({
           ref={bodyRef}
           onTouchStart={handleTouchStart}
           onTouchEnd={handleTouchEnd}
-          className="flex min-h-0 flex-col overflow-y-auto overscroll-contain gap-6 p-5 md:p-8 lg:p-12"
+          className="min-h-0 overflow-y-auto overscroll-contain"
         >
-          <div className={imageClassName}>
-            <img
-              key={image}
-              src={image}
-              alt={imageAlt}
-              className="mx-auto w-full max-h-[55dvh] object-contain"
-            />
+          <div className="p-5 md:p-8 lg:p-12">
+            <div className={imageClassName}>
+              <img
+                key={image}
+                src={image}
+                alt={imageAlt}
+                className="mx-auto w-full max-h-[55dvh] object-contain"
+              />
+            </div>
           </div>
-          {children}
+          <div className="flex flex-col gap-6 bg-white p-5 text-gray-900 md:p-8 lg:p-12">
+            {children}
+          </div>
         </div>
       </div>
 
