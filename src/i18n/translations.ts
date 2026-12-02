@@ -136,6 +136,11 @@ const en: Dictionary = {
   'pagination.prev': 'Prev',
   'pagination.next': 'Next',
   'pagination.last': 'Last',
+
+  'dialog.openDetails': 'Show details',
+  'dialog.close': 'Close',
+  'dialog.previous': 'Previous',
+  'dialog.next': 'Next',
 };
 
 const it: Dictionary = {
@@ -256,6 +261,11 @@ const it: Dictionary = {
   'pagination.prev': 'Prec',
   'pagination.next': 'Succ',
   'pagination.last': 'Ultima',
+
+  'dialog.openDetails': 'Mostra dettagli',
+  'dialog.close': 'Chiudi',
+  'dialog.previous': 'Precedente',
+  'dialog.next': 'Successivo',
 
   // Prefixes (the flag denotes the original talk language and is kept as-is)
   '👔 Work:': '👔 Lavoro:',

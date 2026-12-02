@@ -7,10 +7,13 @@ import Select, {
   SingleValueProps,
 } from 'react-select';
 import { useTranslation } from '../../i18n/context';
+import { SKILL_LABELS } from '../About/skillLabels';
+import DetailDialog from '../DetailDialog/DetailDialog';
+import { useDeepLinkedItem } from '../DetailDialog/useDeepLinkedItem';
 import { navbarContainerClasses } from '../layout';
 import Pagination from '../Pagination/Pagination';
 import { getIcon } from './helper';
-import Project, { ProjectProps } from './Project';
+import Project, { ProjectLinks, ProjectProps } from './Project';
 import { Filter, OptionType } from './project.model';
 import { allSkills } from './ProjectList';
 
@@ -32,6 +35,12 @@ const CustomSingleValue = (props: SingleValueProps<OptionType, boolean>) => {
   );
 };
 
+const getProjectTitle = (project: ProjectProps): string => project.title;
+
+// Logos drawn for a dark background carry their colour as a bg-[#…] class in customClass.
+const imageBackground = (customClass?: string): string =>
+  customClass?.match(/bg-\[#[0-9a-fA-F]+\]/)?.[0] ?? 'bg-white';
+
 const PaginationComponent = ({
   items,
   itemsPerPage = 6,
@@ -43,7 +52,6 @@ const PaginationComponent = ({
   const [currentFilter, setCurrentFilter] = useState(Filter.ALL);
   const [selectedOption, setSelectedOption] = useState<OptionType | null>(null);
   const [menuOpen, setMenuOpen] = useState(false);
-
   const options: OptionType[] = [...allSkills].map((skill: string) => ({
     value: skill,
     label: skill,
@@ -52,6 +60,14 @@ const PaginationComponent = ({
   const filteredItems = items
     .filter((i) => currentFilter === Filter.ALL || i.prefix?.toLowerCase().includes(currentFilter))
     .filter((item) => !selectedOption || item.skills.includes(selectedOption.value));
+
+  const {
+    selected: selectedProject,
+    open: openProject,
+    close: closeProject,
+    prev: prevProject,
+    next: nextProject,
+  } = useDeepLinkedItem('project', items, getProjectTitle, filteredItems);
 
   const updateFilterSkills = (newValue: SingleValue<OptionType> | MultiValue<OptionType>): void => {
     if (!Array.isArray(newValue)) {
@@ -100,53 +116,76 @@ const PaginationComponent = ({
   );
 
   return (
-    <Pagination
-      items={filteredItems}
-      itemsPerPage={itemsPerPage}
-      controls={controls}
-      resetKey={`${currentFilter}-${selectedOption?.value ?? ''}`}
-      className="flex flex-col lg:min-h-screen pt-[50px]"
-      barClassName="mb-4 border-t-2 border-white"
-      barContentClassName={navbarContainerClasses}
-    >
-      {(currentItems) => (
-        <div className="w-full flex-1 flex">
-          <div className={`${navbarContainerClasses} w-full flex`}>
-            {/* two rows of 3 share the viewport height left below the navbar and filter bar */}
-            <div className="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 lg:grid-rows-[repeat(2,minmax(18rem,1fr))] gap-4 mb-20 mx-auto">
-              {currentItems.map(
-                ({
-                  prefix,
-                  title,
-                  description,
-                  image,
-                  skills,
-                  demo,
-                  website,
-                  date,
-                  github,
-                  customClass,
-                }) => (
+    <>
+      <Pagination
+        items={filteredItems}
+        itemsPerPage={itemsPerPage}
+        controls={controls}
+        resetKey={`${currentFilter}-${selectedOption?.value ?? ''}`}
+        className="flex flex-col lg:min-h-screen pt-[50px]"
+        barClassName="mb-4 border-t-2 border-white"
+        barContentClassName={navbarContainerClasses}
+      >
+        {(currentItems) => (
+          <div className="w-full flex-1 flex">
+            <div className={`${navbarContainerClasses} w-full flex`}>
+              {/* two rows of 3 share the viewport height left below the navbar and filter bar */}
+              <div className="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 lg:grid-rows-[repeat(2,minmax(18rem,1fr))] gap-4 mb-20 mx-auto">
+                {currentItems.map((project) => (
                   <Project
-                    prefix={prefix}
-                    title={title}
-                    description={description}
-                    image={image}
-                    skills={skills}
-                    demo={demo}
-                    website={website}
-                    github={github}
-                    date={date}
-                    customClass={customClass}
+                    key={project.title}
+                    {...project}
                     menuOpen={menuOpen}
+                    onOpen={() => openProject(project)}
                   />
-                ),
-              )}
+                ))}
+              </div>
             </div>
           </div>
-        </div>
+        )}
+      </Pagination>
+
+      {selectedProject && (
+        <DetailDialog
+          onClose={closeProject}
+          onPrev={prevProject}
+          onNext={nextProject}
+          title={
+            <>
+              {selectedProject.prefix && (
+                <strong className="text-red-400">{t(selectedProject.prefix)}</strong>
+              )}{' '}
+              {t(selectedProject.title)}
+            </>
+          }
+          image={selectedProject.image}
+          imageAlt={t(selectedProject.title)}
+          imageClassName={imageBackground(selectedProject.customClass)}
+        >
+          {selectedProject.date && <p className="text-gray-300">{selectedProject.date}</p>}
+          {selectedProject.description && (
+            <p className="whitespace-pre-line">{t(selectedProject.description)}</p>
+          )}
+          <ul className="flex flex-wrap gap-2">
+            {selectedProject.skills.map((skill) => (
+              <li
+                key={skill}
+                className="inline-flex items-center gap-2 rounded bg-white px-2 py-1 text-gray-800"
+              >
+                {getIcon(skill, false, 'inline-block w-5 h-5 mt-0!', 'text-xl mt-0!')}
+                {SKILL_LABELS[skill] ?? skill}
+              </li>
+            ))}
+          </ul>
+          <ProjectLinks
+            github={selectedProject.github}
+            demo={selectedProject.demo}
+            website={selectedProject.website}
+            className="mb-1"
+          />
+        </DetailDialog>
       )}
-    </Pagination>
+    </>
   );
 };
 

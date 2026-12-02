@@ -1,0 +1,182 @@
+import ChevronLeftIcon from '@mui/icons-material/ChevronLeft';
+import ChevronRightIcon from '@mui/icons-material/ChevronRight';
+import CloseIcon from '@mui/icons-material/Close';
+import { ReactNode, TouchEvent, useEffect, useId, useRef } from 'react';
+import { useTranslation } from '../../i18n/context';
+
+interface DetailDialogProps {
+  onClose: () => void;
+  /** Undefined at the start of the list: the button is shown disabled. */
+  onPrev?: () => void;
+  /** Undefined at the end of the list: the button is shown disabled. */
+  onNext?: () => void;
+  title: ReactNode;
+  image: string;
+  imageAlt: string;
+  imageClassName?: string;
+  children?: ReactNode;
+}
+
+/** Opens as a modal when mounted; unmount it to close. */
+export default function DetailDialog({
+  onClose,
+  onPrev,
+  onNext,
+  title,
+  image,
+  imageAlt,
+  imageClassName = 'bg-black',
+  children,
+}: DetailDialogProps): JSX.Element {
+  const { t } = useTranslation();
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const closeButtonRef = useRef<HTMLButtonElement>(null);
+  const bodyRef = useRef<HTMLDivElement>(null);
+  const touchStartRef = useRef<{ x: number; y: number } | null>(null);
+  const titleId = useId();
+  // Captured during the first render, before showModal() moves focus into the dialog.
+  const openerRef = useRef(document.activeElement);
+
+  useEffect(() => {
+    const dialog = dialogRef.current;
+    if (!dialog) {
+      return;
+    }
+
+    const opener = openerRef.current;
+    const previousOverflow = document.documentElement.style.overflow;
+    dialog.showModal();
+    // Without this, Chrome focuses the content wrapper whenever it is scrollable.
+    closeButtonRef.current?.focus();
+    document.documentElement.style.overflow = 'hidden';
+
+    return () => {
+      dialog.close();
+      document.documentElement.style.overflow = previousOverflow;
+      if (opener instanceof HTMLElement) {
+        opener.focus({ preventScroll: true });
+      }
+    };
+  }, []);
+
+  useEffect(() => {
+    bodyRef.current?.scrollTo({ top: 0 });
+  }, [image]);
+
+  const hasPrev = !!onPrev;
+  const hasNext = !!onNext;
+  useEffect(() => {
+    // Reaching either end disables the arrow that was just used; keep focus inside the dialog.
+    const active = document.activeElement;
+    if (active instanceof HTMLButtonElement && active.disabled) {
+      closeButtonRef.current?.focus();
+    }
+  }, [hasPrev, hasNext]);
+
+  const handleTouchStart = (event: TouchEvent): void => {
+    const touch = event.changedTouches[0];
+    touchStartRef.current = { x: touch.clientX, y: touch.clientY };
+  };
+
+  const handleTouchEnd = (event: TouchEvent): void => {
+    const start = touchStartRef.current;
+    touchStartRef.current = null;
+    if (!start) {
+      return;
+    }
+    const dx = event.changedTouches[0].clientX - start.x;
+    const dy = event.changedTouches[0].clientY - start.y;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy)) {
+      (dx < 0 ? onNext : onPrev)?.();
+    }
+  };
+
+  const navButton = (direction: 'previous' | 'next', className: string): JSX.Element => {
+    const handler = direction === 'previous' ? onPrev : onNext;
+    const Icon = direction === 'previous' ? ChevronLeftIcon : ChevronRightIcon;
+    return (
+      <button
+        type="button"
+        onClick={handler}
+        disabled={!handler}
+        aria-label={t(`dialog.${direction}`)}
+        className={`shrink-0 items-center justify-center text-white hover:cursor-pointer hover:bg-gray-600 disabled:opacity-30 disabled:cursor-not-allowed disabled:hover:bg-transparent focus-visible:outline-2 focus-visible:outline-red-400 ${className}`}
+      >
+        <Icon fontSize="inherit" />
+      </button>
+    );
+  };
+
+  const outsideNavClasses =
+    'hidden sm:flex h-12 w-12 text-4xl rounded-full border border-gray-500 bg-gray-800/90 disabled:hover:bg-gray-800/90';
+  const headerNavClasses = 'flex sm:hidden p-1 text-2xl rounded';
+
+  return (
+    <dialog
+      ref={dialogRef}
+      aria-labelledby={titleId}
+      // Esc is turned into a state change, so the dialog closes through the same path as the X.
+      onCancel={(event) => {
+        event.preventDefault();
+        onClose();
+      }}
+      // Fallback for when the browser closes the dialog without a cancel event (e.g. repeated Esc
+      // without user activation). The event is dispatched asynchronously, so it may arrive after
+      // the dialog was reopened (StrictMode remounts the effect above); then it must be ignored.
+      onClose={(event) => !event.currentTarget.open && onClose()}
+      // The dialog element spans the viewport around the visible box and the arrows, so a click
+      // whose target is the dialog itself landed on the backdrop area.
+      onClick={(event) => event.target === event.currentTarget && onClose()}
+      onKeyDown={(event) => {
+        const handler = { ArrowLeft: onPrev, ArrowRight: onNext }[event.key];
+        if (handler) {
+          event.preventDefault();
+          handler();
+        }
+      }}
+      className="m-0 h-dvh w-full max-h-none max-w-none border-0 bg-transparent p-2 sm:px-4 overflow-hidden backdrop:bg-black/75 open:flex items-center justify-center gap-4"
+    >
+      {navButton('previous', outsideNavClasses)}
+
+      <div className="flex min-w-0 w-full max-w-4xl max-h-full flex-col border border-gray-500 bg-gray-800 text-white shadow-2xl">
+        <div className="flex shrink-0 items-start gap-3 border-b border-gray-600 px-4 py-3 sm:px-6 sm:py-4">
+          <h2 id={titleId} className="flex-1 text-lg sm:text-xl leading-snug">
+            {title}
+          </h2>
+          <div className="flex shrink-0 items-center gap-1">
+            {navButton('previous', headerNavClasses)}
+            {navButton('next', headerNavClasses)}
+            <button
+              ref={closeButtonRef}
+              type="button"
+              onClick={onClose}
+              aria-label={t('dialog.close')}
+              className="p-1 rounded hover:bg-gray-600 hover:cursor-pointer focus-visible:outline-2 focus-visible:outline-red-400"
+            >
+              <CloseIcon />
+            </button>
+          </div>
+        </div>
+
+        <div
+          ref={bodyRef}
+          onTouchStart={handleTouchStart}
+          onTouchEnd={handleTouchEnd}
+          className="flex min-h-0 flex-col gap-4 overflow-y-auto overscroll-contain p-4 sm:p-6"
+        >
+          <div className={imageClassName}>
+            <img
+              key={image}
+              src={image}
+              alt={imageAlt}
+              className="mx-auto w-full max-h-[55dvh] object-contain"
+            />
+          </div>
+          {children}
+        </div>
+      </div>
+
+      {navButton('next', outsideNavClasses)}
+    </dialog>
+  );
+}

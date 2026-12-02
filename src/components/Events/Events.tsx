@@ -1,23 +1,13 @@
 import SmartDisplayIcon from '@mui/icons-material/SmartDisplay';
 import { useState } from 'react';
 import { useTranslation } from '../../i18n/context';
+import DetailDialog from '../DetailDialog/DetailDialog';
+import { useDeepLinkedItem } from '../DetailDialog/useDeepLinkedItem';
 import { navbarContainerClasses } from '../layout';
 import Pagination from '../Pagination/Pagination';
-import Talk from './Talk';
+import Talk, { TalkLinks, TalkProps } from './Talk';
 
-interface TalkData {
-  image: string;
-  prefix: string;
-  title: string;
-  slides?: string;
-  video?: string;
-  interview?: string;
-  event?: string;
-  github?: string;
-  website?: string;
-}
-
-const talks: TalkData[] = [
+const talks: TalkProps[] = [
   {
     image: 'events/DevFest-2026-agentic-engineering.jpg',
     prefix: '🇮🇹 Speaker:',
@@ -171,6 +161,8 @@ const talks: TalkData[] = [
   },
 ];
 
+const getTalkTitle = (talk: TalkProps): string => talk.title;
+
 export default function Events(): JSX.Element {
   const { t } = useTranslation();
   const [onlyVideo, setOnlyVideo] = useState(false);
@@ -179,6 +171,14 @@ export default function Events(): JSX.Element {
   const filteredTalks = talks.filter(
     (talk) => (!onlyVideo || talk.video) && (!onlyGithub || talk.github),
   );
+
+  const {
+    selected: selectedTalk,
+    open: openTalk,
+    close: closeTalk,
+    prev: prevTalk,
+    next: nextTalk,
+  } = useDeepLinkedItem('event', talks, getTalkTitle, filteredTalks);
 
   return (
     <div id="events" className="pt-[50px]">
@@ -223,7 +223,7 @@ export default function Events(): JSX.Element {
               <div className={navbarContainerClasses}>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                   {currentTalks.map((talk) => (
-                    <Talk key={talk.title} {...talk} />
+                    <Talk key={talk.title} {...talk} onOpen={() => openTalk(talk)} />
                   ))}
                 </div>
               </div>
@@ -231,6 +231,27 @@ export default function Events(): JSX.Element {
           </Pagination>
         </div>
       </div>
+
+      {selectedTalk && (
+        <DetailDialog
+          onClose={closeTalk}
+          onPrev={prevTalk}
+          onNext={nextTalk}
+          title={
+            <>
+              <strong className="text-red-300">{t(selectedTalk.prefix)}</strong>{' '}
+              {t(selectedTalk.title)}
+            </>
+          }
+          image={selectedTalk.image}
+          imageAlt={t(selectedTalk.title)}
+        >
+          {selectedTalk.description && (
+            <p className="whitespace-pre-line">{t(selectedTalk.description)}</p>
+          )}
+          <TalkLinks {...selectedTalk} />
+        </DetailDialog>
+      )}
     </div>
   );
 }
