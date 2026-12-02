@@ -245,11 +245,12 @@ export default function Events(): JSX.Element {
           }
           image={selectedTalk.image}
           imageAlt={t(selectedTalk.title)}
+          detailsTone="dark"
         >
           {selectedTalk.description && (
             <p className="whitespace-pre-line">{t(selectedTalk.description)}</p>
           )}
-          <TalkLinks {...selectedTalk} className="[&_a:hover]:text-red-700" />
+          <TalkLinks {...selectedTalk} />
         </DetailDialog>
       )}
     </div>

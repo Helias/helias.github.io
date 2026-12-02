@@ -14,8 +14,16 @@ interface DetailDialogProps {
   image: string;
   imageAlt: string;
   imageClassName?: string;
+  /** `light`: details on a white panel; `dark`: details on the dialog's own dark background. */
+  detailsTone?: 'light' | 'dark';
   children?: ReactNode;
 }
+
+const detailsTones = {
+  light: 'bg-white text-gray-900',
+  // Same background as the image area above, so its padding already separates the two.
+  dark: 'text-white pt-0 md:pt-0 lg:pt-0',
+};
 
 /** Opens as a modal when mounted; unmount it to close. */
 export default function DetailDialog({
@@ -26,6 +34,7 @@ export default function DetailDialog({
   image,
   imageAlt,
   imageClassName = 'bg-black',
+  detailsTone = 'light',
   children,
 }: DetailDialogProps): JSX.Element {
   const { t } = useTranslation();
@@ -174,7 +183,7 @@ export default function DetailDialog({
               />
             </div>
           </div>
-          <div className="flex flex-col gap-6 bg-white p-5 text-gray-900 md:p-8 lg:p-12">
+          <div className={`flex flex-col gap-6 p-5 md:p-8 lg:p-12 ${detailsTones[detailsTone]}`}>
             {children}
           </div>
         </div>
