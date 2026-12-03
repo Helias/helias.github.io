@@ -179,7 +179,7 @@ function CourseContent({ course }: { course: CourseInfo }): JSX.Element {
           <p className="text-white text-lg">{t(course.descriptionKey)}</p>
 
           <div
-            className="mt-4 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-[repeat(var(--topic-columns),minmax(0,1fr))] place-items-center gap-x-10 gap-y-4"
+            className="mt-4 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-[repeat(var(--topic-columns),minmax(0,1fr))] place-items-center gap-x-4 sm:gap-x-10 gap-y-4"
             style={
               { '--topic-columns': Math.ceil(course.topics.length / 2) } as React.CSSProperties
             }

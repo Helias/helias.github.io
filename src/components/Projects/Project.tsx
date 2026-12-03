@@ -119,7 +119,7 @@ export default function Project({
         )}
 
         {skills?.length && (
-          <div className="text-center pt-2 border-t-1 border-gray-800 text-2xl">
+          <div className="text-center pt-2 border-t-1 border-gray-800 text-2xl break-words">
             {skills
               // .sort()
               .map((skill) => getIcon(skill, true, 'inline-block w-8 h-8'))}
