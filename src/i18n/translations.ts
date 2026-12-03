@@ -52,7 +52,7 @@ const en: Dictionary = {
   'about.education.degrees': 'Degrees',
   'about.education.languages': 'Languages',
   'experience.bam.desc':
-    'Helping digitalize construction processes, for a more sustainable future and against the housing shortage in the Netherlands, with TypeScript, Angular, NgRx, Nx, Node.js, NestJS, .NET and Tailwind. Keeping the project maintainable with Playwright E2E tests next to unit tests.',
+    'Helping digitalize construction processes, for a more sustainable future and against the housing shortage in the Netherlands, with TypeScript, Angular, NgRx, Nx, Node.js, NestJS, .NET and Tailwind. Keeping the project maintainable with Playwright E2E tests next to unit tests. I also work with agentic AI tools and Spec-Driven Development, using OpenSpec.',
   'experience.fedex-lead.desc':
     'Team lead of the MAGR team: led frontend development and the releases of this international web application, coordinated with other teams, and interviewed, hired and onboarded new developers.',
   'experience.unict.desc':
@@ -178,7 +178,7 @@ const it: Dictionary = {
   'about.education.degrees': 'Titoli di studio',
   'about.education.languages': 'Lingue',
   'experience.bam.desc':
-    'Contribuisco alla digitalizzazione dei processi edilizi, per un futuro più sostenibile e contro la carenza di alloggi nei Paesi Bassi, con TypeScript, Angular, NgRx, Nx, Node.js, NestJS, .NET e Tailwind. Mantengo il progetto manutenibile con test E2E in Playwright accanto agli unit test.',
+    'Contribuisco alla digitalizzazione dei processi edilizi, per un futuro più sostenibile e contro la carenza di alloggi nei Paesi Bassi, con TypeScript, Angular, NgRx, Nx, Node.js, NestJS, .NET e Tailwind. Mantengo il progetto manutenibile con test E2E in Playwright accanto agli unit test. Lavoro anche con strumenti di agentic AI e con lo Spec-Driven Development, usando OpenSpec.',
   'experience.fedex-lead.desc':
     'Team lead del team MAGR: ho guidato lo sviluppo frontend e i rilasci di questa applicazione web internazionale, mi sono coordinato con gli altri team e ho svolto colloqui, assunto e inserito nuovi sviluppatori.',
   'experience.unict.desc':
@@ -395,8 +395,8 @@ const it: Dictionary = {
     'Workshop sui bot Telegram - Google I/O Extended al GDG di Catania',
 
   // Work experience roles and institutions
-  'Fullstack Developer (freelancer)': 'Sviluppatore fullstack (freelance)',
-  'Software Developer (freelancer)': 'Sviluppatore software (freelance)',
+  'Fullstack Developer (freelance)': 'Sviluppatore fullstack (freelance)',
+  'Software Developer (freelance)': 'Sviluppatore software (freelance)',
   'Web Developer (part-time)': 'Sviluppatore web (part-time)',
   'Contract Professor': 'Professore a contratto',
   'University of Catania': 'Università di Catania',

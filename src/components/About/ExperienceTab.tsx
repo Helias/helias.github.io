@@ -13,7 +13,7 @@ interface Job {
 const MAIN_JOBS: Job[] = [
   {
     id: 'bam',
-    role: 'Fullstack Developer (freelancer)',
+    role: 'Fullstack Developer (freelance)',
     company: 'Royal BAM Group',
     url: 'https://www.bam.com/en',
     start: '2025-05',
@@ -43,7 +43,7 @@ const MAIN_JOBS: Job[] = [
   },
   {
     id: 'fiverr',
-    role: 'Software Developer (freelancer)',
+    role: 'Software Developer (freelance)',
     company: 'Fiverr',
     url: 'https://www.fiverr.com/helias32',
     start: '2018-08',

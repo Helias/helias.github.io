@@ -20,12 +20,12 @@
 - Testing & QA: Cypress, Playwright, Jest, Karma, Jasmine, Pytest, Selenium, A/B Testing (Optimizely), Accessibility (WCAG)
 - Infrastructure & DevOps: Docker, CI/CD (GitHub Actions, Jenkins), Azure, Linux (OpenWRT, DDWRT), Firebase, Supabase, Nginx, Apache, Radius
 - Tools & UI/UX: Git (GitHub, GitLab, Bitbucket), Nx, Webpack, Vite, Jira, Figma, Adobe Analytics, SASS, TailwindCSS, Bootstrap, Material Design, WordPress
-- AI: Agentic AI (skills, rules, and tools for AI coding agents)
+- AI: Agentic Engineering, Spec-Driven Development (SDD), OpenSpec, MCP, AI agent skills & subagents, Agent context management
 - Methodologies: Scrum, SAFe-Agile, Kanban, Technical Writing (LaTeX)
 
 ## Work Experience
 - [Projects](https://stefanoborzi.dev/#projects): Full-stack developer with a strong focus on front-end (Angular). Selected roles:
-  - Fullstack Developer (freelance), Royal BAM Group, May 2025 - Present: digitalizing construction processes (TypeScript, Angular, Node.js, NestJS, NgRx, .NET, Nx, Playwright)
+  - Fullstack Developer (freelance), Royal BAM Group, May 2025 - Present: digitalizing construction processes (TypeScript, Angular, Node.js, NestJS, NgRx, .NET, Nx, Playwright), also with agentic AI tools and Spec-Driven Development, using OpenSpec
   - Team Lead, FedEx, Jan 2023 - May 2025: led frontend development, releases, and hiring for an international web app
   - Senior Programmer Analyst, FedEx, Jan 2021 - Dec 2022: 33% app size reduction, Angular upgrades, performance optimization
   - Software Engineer, Infront Finance (ex VWD group), Jan 2020 - Dec 2020: FinTech platform, removed jQuery dependency

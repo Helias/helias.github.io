@@ -29,7 +29,8 @@ const SKILL_GROUPS: { labelKey: string; skills: string }[] = [
   },
   {
     labelKey: 'skills.group.methodologies',
-    skills: 'Jira, Scrum, SAFe-Agile, Kanban',
+    skills:
+      'Agentic Engineering, Spec-Driven Development (SDD), OpenSpec, MCP, AI agent skills & subagents, Agent context management, Jira, Scrum, SAFe-Agile, Kanban',
   },
 ];
 

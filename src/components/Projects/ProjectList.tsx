@@ -4,9 +4,10 @@ export const ProjectList: ProjectProps[] = [
   {
     prefix: '👔 Work:',
     title: 'Developed a software management application',
-    description: `**Fullstack Developer (freelancer) - Royal BAM Group (May 2025 - Present)**
+    description: `**Fullstack Developer (freelance) - Royal BAM Group (May 2025 - Present)**
 I am working using TypeScript, Angular, Node.js, NX, NestJS, Tailwind, NgRx, .NET, and other modern technologies to help digitalize construction processes, build a more sustainable future, and combat the housing shortage in the Netherlands.
-Ensuring the maintainability of the project by implementing E2E tests through Playwright next to unit tests.`,
+Ensuring the maintainability of the project by implementing E2E tests through Playwright next to unit tests.
+I also work with agentic AI tools and Spec-Driven Development, using OpenSpec.`,
     image: 'projects/BAM.jpg',
     skills: [
       'typescript',
@@ -74,7 +75,7 @@ The main technologies involved are the following. TypeScript using the Angular f
   {
     prefix: '👔 Work:',
     title: 'Provided services as freelancer in Fiverr',
-    description: `**Software Developer (freelancer) - Fiverr (Aug 2018 - Jan 2020)**
+    description: `**Software Developer (freelance) - Fiverr (Aug 2018 - Jan 2020)**
 [Fiverr profile](https://www.fiverr.com/users/helias32/) - Managed end-to-end client communication, requirements gathering, and project scoping for various international software projects. Developed high-performance web scraping tools using Python and Node.js, alongside interactive Telegram chatbots and custom automation scripts. Delivered significant performance gains by refactoring existing codebases to improve application execution speed and maintainability. Consistently balanced technical development with the management of client expectations to deliver scalable, high-quality software solutions.`,
     image: 'projects/fiverr.jpg',
     skills: [

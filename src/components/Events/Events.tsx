@@ -137,8 +137,7 @@ const talks: TalkProps[] = [
     prefix: '🇮🇹 Speaker:',
     title: 'Telegram Bot Talk and Workshop at the Google DevFest 2018',
     slides: 'https://prezi.com/view/AluIOuBoblmABtfK7nDG/',
-    event:
-      'https://discover.events.com/it/sicilia/catania/e/business/gdg-devfest-catania-2018-citta-scienza-281148439',
+    event: 'https://www.eventbrite.it/e/biglietti-gdg-devfest-catania-2018-53145980057',
   },
   {
     image: 'events/devfest-med-nov-2017.jpg',
