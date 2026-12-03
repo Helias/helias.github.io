@@ -43,7 +43,7 @@
 ## Teaching
 - [Teachings](https://stefanoborzi.dev/#teachings): Contract Professor at the University of Catania, Department of Mathematics and Computer Science.
 - "Software Quality and Project Development", master's course (academic year 2026/2027). Covers UNIX shell, Git/GitHub workflows, open-source engagement, Python, unit and end-to-end testing with Playwright, Docker, code quality (SOLID), CI/CD, and agentic coding with AI assistants.
-  - [Course page](https://web.dmi.unict.it/courses/lm-18/course-units?aa=127&ins=9799487) | [Course GitHub Organization](https://github.com/UNICT-Quality-Development/) | [Telegram](https://t.me/unict_sqpd)
+  - [Course page](https://web.dmi.unict.it/courses/lm-18/course-units?aa=127&ins=9799487) | [Course GitHub Organization](https://github.com/UNICT-Quality-Development/) | [Slides](https://slides.com/stefanoborzi/sqpd) | [Students Projects](https://unict-quality-development.github.io/git-catalogue/#/) | [Telegram](https://t.me/unict_sqpd)
 - "Quality Development", bachelor's course (academic years 2021/2022, 2022/2023, 2023/2024 and 2025/2026). Covers UNIX shell, Git/GitHub workflows, open-source engagement, Python, unit testing, code quality (SOLID), and CI/CD.
   - [Course GitHub Organization](https://github.com/UNICT-Quality-Development/) | [Slides](https://unict-quality-development.github.io/QualityDevelopment-slides/) | [Students Projects](https://unict-quality-development.github.io/git-catalogue/) | [Telegram](https://t.me/unict_qd)
 
