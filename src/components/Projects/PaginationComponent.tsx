@@ -41,9 +41,12 @@ const getProjectTitle = (project: ProjectProps): string => project.title;
 const imageBackground = (customClass?: string): string =>
   customClass?.match(/bg-\[#[0-9a-fA-F]+\]/)?.[0] ?? 'bg-white';
 
-// Renders the [label](url) links of a description; everything else stays plain text.
+// Renders the [label](url) links and **bold** parts of a description; the rest stays plain text.
 const renderDescription = (text: string): ReactNode[] =>
-  text.split(/(\[[^\]]+\]\([^)]+\))/).map((part, index) => {
+  text.split(/(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*)/).map((part, index) => {
+    if (part.startsWith('**')) {
+      return <strong key={index}>{part.slice(2, -2)}</strong>;
+    }
     const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
     return link ? (
       <a key={index} href={link[2]} target="_blank" className="underline hover:text-black">

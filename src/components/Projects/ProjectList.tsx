@@ -30,11 +30,11 @@ Ensuring the maintainability of the project by implementing E2E tests through Pl
   {
     prefix: '👔 Work:',
     title: 'Developed and maintained the FedEx rating application',
-    description: `Team Lead - FedEx (Jan 2023 - May 2025)
+    description: `**Team Lead - FedEx (Jan 2023 - May 2025)**
 I worked on the MAGR team, where I acted as Team Lead, and I was responsible for releasing [this international web application](https://www.fedex.com/en-us/online/rating.html).
 I led frontend development, overseeing feature implementation, release management, cross-team coordination, and was responsible for interviewing, hiring, and onboarding new developers in the team.
 
-Senior Programmer Analyst - FedEx (Jan 2021 - Dec 2022)
+**Senior Programmer Analyst - FedEx (Jan 2021 - Dec 2022)**
 I optimized Google Maps usage, reducing company costs and sharing my approach with other teams to enhance efficiency across departments. I also analyzed the application’s source map, removing unused packages from the production build and replacing outdated, non-treeshakable packages with modern alternatives, achieving a 33% reduction in application size. Additionally, I improved TypeScript code quality by examining the transpiled JavaScript, resulting in further size reductions and enhanced overall performance. I actively upgraded Angular to the latest version available whenever possible, ensuring the application remained up to date with the newest features and improvements.
 The main technologies involved are the following: TypeScript, Angular (v18+), NGRX, Redux, Software testing with Jasmine, Karma, A/B testing through Optimizely, Playwright & Cypress for e2e tests`,
     image: 'projects/FedEx_0.png',
