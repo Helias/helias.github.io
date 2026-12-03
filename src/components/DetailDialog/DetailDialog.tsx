@@ -75,12 +75,14 @@ export default function DetailDialog({
   const hasPrev = !!onPrev;
   const hasNext = !!onNext;
   useEffect(() => {
-    // Reaching either end disables the arrow that was just used; keep focus inside the dialog.
+    // Changing item can disable the arrow that was just used or remove the focused link; keep focus
+    // inside the dialog, which is also what receives the arrow keys.
     const active = document.activeElement;
-    if (active instanceof HTMLButtonElement && active.disabled) {
+    const isDisabled = active instanceof HTMLButtonElement && active.disabled;
+    if (isDisabled || !dialogRef.current?.contains(active)) {
       closeButtonRef.current?.focus();
     }
-  }, [hasPrev, hasNext]);
+  }, [image, hasPrev, hasNext]);
 
   const handleTouchStart = (event: TouchEvent): void => {
     const touch = event.changedTouches[0];
