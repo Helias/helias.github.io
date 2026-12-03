@@ -106,7 +106,7 @@ const en: Dictionary = {
   'teachings.link.projects': 'Students Projects',
   'teachings.link.telegram': 'Telegram',
   'teachings.sqpd.desc':
-    'The course covers topics such as UNIX Shell usage, version control with Git and GitHub workflows, open-source community engagement, Python programming, unit and end-to-end testing with Playwright, containerization with Docker, code quality principles (ex. SOLID), Continuous Integration/Continuous Deployment (CI/CD) tools, and agentic coding with AI assistants.',
+    'The course covers topics such as UNIX Shell usage, version control with Git and GitHub workflows, open-source community engagement, Python programming, unit testing with pytest, end-to-end testing with Playwright, code quality principles (ex. SOLID, clean code), CI/CD pipelines with GitHub Actions, containerization with Docker and Docker Compose, and agentic engineering (ex. context management, skills and subagents, MCP, spec-driven development).',
   'teachings.qd.desc':
     'The course covers topics such as UNIX Shell usage, version control with Git and GitHub workflows, open-source community engagement, Python programming, unit testing, code quality principles (ex. SOLID), and Continuous Integration/Continuous Deployment (CI/CD) tools.',
 
@@ -232,7 +232,7 @@ const it: Dictionary = {
   'teachings.link.projects': 'Progetti degli studenti',
   'teachings.link.telegram': 'Telegram',
   'teachings.sqpd.desc':
-    "Il corso affronta argomenti come l'uso della shell UNIX, il controllo di versione con Git e i workflow di GitHub, la partecipazione alle community open-source, la programmazione in Python, gli unit test e i test end-to-end con Playwright, la containerizzazione con Docker, i principi di qualità del codice (es. SOLID), gli strumenti di Continuous Integration/Continuous Deployment (CI/CD) e l'agentic coding con assistenti AI.",
+    "Il corso affronta argomenti come l'uso della shell UNIX, il controllo di versione con Git e i workflow di GitHub, la partecipazione alle community open-source, la programmazione in Python, gli unit test con pytest, i test end-to-end con Playwright, i principi di qualità del codice (es. SOLID, clean code), le pipeline CI/CD con GitHub Actions, la containerizzazione con Docker e Docker Compose e l'agentic engineering (es. gestione del contesto, skill e subagent, MCP, spec-driven development).",
   'teachings.qd.desc':
     "Il corso affronta argomenti come l'uso della shell UNIX, il controllo di versione con Git e i workflow di GitHub, la partecipazione alle community open-source, la programmazione in Python, gli unit test, i principi di qualità del codice (es. SOLID) e gli strumenti di Continuous Integration/Continuous Deployment (CI/CD).",
 

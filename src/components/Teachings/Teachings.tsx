@@ -59,7 +59,7 @@ const COURSES: CourseInfo[] = [
       { alt: 'Playwright', images: ['teachings/playwright.svg'] },
       { alt: 'Docker', images: ['teachings/docker.svg'] },
       {
-        alt: 'Agentic coding',
+        alt: 'Agentic engineering',
         images: ['teachings/openai.svg', 'teachings/claude-code.svg', 'teachings/opencode.svg'],
       },
     ],
