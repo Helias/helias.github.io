@@ -4,6 +4,7 @@ import EmailIcon from '@mui/icons-material/Email';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import SchoolIcon from '@mui/icons-material/School';
 import TelegramIcon from '@mui/icons-material/Telegram';
+import { createSvgIcon } from '@mui/material';
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { useTranslation } from '../../i18n/context';
 import AboutTab from './AboutTab';
@@ -18,6 +19,12 @@ const TABS: { labelKey: string; hash?: string; Panel: () => JSX.Element }[] = [
   { labelKey: 'about.tab.education', hash: '#education', Panel: EducationTab },
   { labelKey: 'skills.title', hash: '#skills', Panel: SkillsTab },
 ];
+
+// @mui/icons-material has no Medium logo.
+const MediumIcon = createSvgIcon(
+  <path d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42s-3.39-2.88-3.39-6.42 1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75s-1.19-2.58-1.19-5.75.53-5.75 1.19-5.75S24 8.83 24 12z" />,
+  'Medium',
+);
 
 // Panels unmount while hidden, so this runs before paint each time its panel is shown.
 function ShownPanel({
@@ -89,7 +96,7 @@ export default function About(): JSX.Element {
       <div className="grid w-full grid-cols-12 items-center gap-y-10">
         <div className="ml-[5vw] text-center md:col-span-5 col-span-12 md:sticky md:top-[calc(var(--spacing-navbar)+2.5rem)] md:self-start">
           <img className="rounded-full h-75 mx-auto border" src="about/Stefano.png" />
-          <div className="mt-10 flex justify-center items-center">
+          <div className="mt-10 flex flex-wrap justify-center items-center">
             <SocialLink url="mailto:stefanoborzi32@gmail.com">
               <EmailIcon sx={{ fontSize: 50 }} />
             </SocialLink>
@@ -101,6 +108,9 @@ export default function About(): JSX.Element {
             </SocialLink>
             <SocialLink url="https://linkedin.com/in/stefanoborzi" classNames="text-blue-900">
               <LinkedInIcon sx={{ fontSize: 50 }} />
+            </SocialLink>
+            <SocialLink url="https://medium.com/@stefanoborzi32">
+              <MediumIcon titleAccess="Medium" sx={{ fontSize: 50 }} />
             </SocialLink>
             <SocialLink url="https://scholar.google.com/citations?user=80n8dycAAAAJ&hl=it">
               <SchoolIcon sx={{ fontSize: 50 }} />
