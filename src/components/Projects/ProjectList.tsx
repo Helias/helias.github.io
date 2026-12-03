@@ -4,7 +4,8 @@ export const ProjectList: ProjectProps[] = [
   {
     prefix: '👔 Work:',
     title: 'Developed a software management application',
-    description: `I am working using TypeScript, Angular, Node.js, NX, NestJS, Tailwind, NgRx, .NET, and other modern technologies to help digitalize construction processes, build a more sustainable future, and combat the housing shortage in the Netherlands.
+    description: `**Fullstack Developer (freelancer) - Royal BAM Group (May 2025 - Present)**
+I am working using TypeScript, Angular, Node.js, NX, NestJS, Tailwind, NgRx, .NET, and other modern technologies to help digitalize construction processes, build a more sustainable future, and combat the housing shortage in the Netherlands.
 Ensuring the maintainability of the project by implementing E2E tests through Playwright next to unit tests.`,
     image: 'projects/BAM.jpg',
     skills: [
@@ -61,7 +62,8 @@ The main technologies involved are the following: TypeScript, Angular (v18+), NG
   {
     prefix: '👔 Work:',
     title: 'Developed a web application for InfrontFinance (ex VWD)',
-    description: `I developed a FinTech platform, keeping the Angular framework version up to date. I removed all jQuery functions from the project, eliminating the dependency on the jQuery library by replacing them with built-in Angular features or native JavaScript alternatives.
+    description: `**Software Engineer - Infront Finance (ex VWD group) (Jan 2020 - Dec 2020)**
+I developed a FinTech platform, keeping the Angular framework version up to date. I removed all jQuery functions from the project, eliminating the dependency on the jQuery library by replacing them with built-in Angular features or native JavaScript alternatives.
 The main technologies involved are the following. TypeScript using the Angular framework and NGRX+Redux, writing unit tests using Jasmine/Karma, SASS/SCSS and the Bootstrap framework`,
     image: 'projects/vwd-group.png',
     skills: ['typescript', 'angular', 'ngrx', 'jasmine', 'karma', 'bootstrap', 'rxjs'],
@@ -72,8 +74,8 @@ The main technologies involved are the following. TypeScript using the Angular f
   {
     prefix: '👔 Work:',
     title: 'Provided services as freelancer in Fiverr',
-    description:
-      '[Fiverr profile](https://www.fiverr.com/users/helias32/) - Managed end-to-end client communication, requirements gathering, and project scoping for various international software projects. Developed high-performance web scraping tools using Python and Node.js, alongside interactive Telegram chatbots and custom automation scripts. Delivered significant performance gains by refactoring existing codebases to improve application execution speed and maintainability. Consistently balanced technical development with the management of client expectations to deliver scalable, high-quality software solutions.',
+    description: `**Software Developer (freelancer) - Fiverr (Aug 2018 - Jan 2020)**
+[Fiverr profile](https://www.fiverr.com/users/helias32/) - Managed end-to-end client communication, requirements gathering, and project scoping for various international software projects. Developed high-performance web scraping tools using Python and Node.js, alongside interactive Telegram chatbots and custom automation scripts. Delivered significant performance gains by refactoring existing codebases to improve application execution speed and maintainability. Consistently balanced technical development with the management of client expectations to deliver scalable, high-quality software solutions.`,
     image: 'projects/fiverr.jpg',
     skills: [
       'angular',
@@ -93,8 +95,8 @@ The main technologies involved are the following. TypeScript using the Angular f
   {
     prefix: '👔 Work:',
     title: 'Software Management for NewTecna & ItaliaHotspot',
-    description:
-      'Served as an IT Consultant and Software Developer for company client NewTecna, overseeing the development of custom software management solutions. Engineered a robust backend using the PHP Laravel framework to provide a secure REST API. Developed the frontend as a Single-Page Application (SPA) using AngularJS to ensure a responsive user experience. Aligned software architecture with specific business goals for client NewTecna through targeted technical consultancy and full-stack development.',
+    description: `**Web Developer (part-time) - ItaliaHotspot (Mar 2018 - Oct 2019)**
+Served as an IT Consultant and Software Developer for company client NewTecna, overseeing the development of custom software management solutions. Engineered a robust backend using the PHP Laravel framework to provide a secure REST API. Developed the frontend as a Single-Page Application (SPA) using AngularJS to ensure a responsive user experience. Aligned software architecture with specific business goals for client NewTecna through targeted technical consultancy and full-stack development.`,
     image: 'projects/newtecna.jpg',
     skills: ['typescript', 'angular', 'php', 'laravel', 'bootstrap', 'mysql', 'rxjs'],
     date: 'Mar 2018 - Oct 2019',
@@ -103,8 +105,8 @@ The main technologies involved are the following. TypeScript using the Angular f
   {
     prefix: '👔 Work:',
     title: 'Software management developed for Codice a Barre Italia & GirasoleEventi',
-    description:
-      'Developed a full-stack software management system featuring a Laravel-based REST API and an AngularJS single-page application - [Demo software management](https://www.youtube.com/watch?v=rXr_9CRw8lk)',
+    description: `**Web Developer (part-time) - Codice a Barre Italia (Sep 2017 - Jan 2018)**
+Developed a full-stack software management system featuring a Laravel-based REST API and an AngularJS single-page application - [Demo software management](https://www.youtube.com/watch?v=rXr_9CRw8lk)`,
     image: 'projects/CodiceaBarreSM.jpg',
     skills: ['angular', 'typescript', 'php', 'laravel', 'bootstrap', 'mysql', 'rxjs'],
     demo: 'https://www.youtube.com/watch?v=rXr_9CRw8lk',
@@ -115,8 +117,8 @@ The main technologies involved are the following. TypeScript using the Angular f
   {
     prefix: '👔 Work:',
     title: 'Software management developed for PerdichizziGioiellerie',
-    description:
-      'Engineered a software management system featuring a Laravel RESTful API and an AngularJS single-page application.',
+    description: `**Web Developer (part-time) - Perdichizzi Gioiellerie (Oct 2016 - Jul 2017)**
+Engineered a software management system featuring a Laravel RESTful API and an AngularJS single-page application.`,
     image: 'projects/perdichizzi.png',
     skills: ['angular', 'typescript', 'php', 'laravel', 'bootstrap', 'mysql', 'rxjs'],
     date: 'Oct 2016 - Jul 2017',
@@ -126,8 +128,8 @@ The main technologies involved are the following. TypeScript using the Angular f
   {
     prefix: '👔 Work:',
     title: 'BarcodeDatabase, website for Codice a Barre Italia',
-    description:
-      'Built an e-commerce ([demo](http://161.97.105.183:8080/BarcodeDatabase/)) platform by integrating WordPress, WooCommerce, and the Telegram API with a custom PHP, Bootstrap, and jQuery frontend.',
+    description: `**Web Developer (part-time) - Codice a Barre Italia (Aug 2016 - Oct 2016)**
+Built an e-commerce ([demo](http://161.97.105.183:8080/BarcodeDatabase/)) platform by integrating WordPress, WooCommerce, and the Telegram API with a custom PHP, Bootstrap, and jQuery frontend.`,
     image: 'projects/BarcodeDatabase.png',
     skills: ['php', 'javascript', 'jquery', 'mysql', 'bootstrap'],
     demo: 'http://161.97.105.183:8080/BarcodeDatabase/index.php',
@@ -137,8 +139,8 @@ The main technologies involved are the following. TypeScript using the Angular f
     prefix: '👔 Work:',
     title:
       'Consultant for ItaliaHotspot, developing a web interface, RadiusServer interface and OpenWRT OS',
-    description:
-      'Acted as a full-stack developer managing PHP/Laravel, Angular/Bootstrap and the configuration of OpenWRT/DDWRT router firmware with FreeRadius servers.',
+    description: `**Web Developer (part-time) - ItaliaHotspot (Aug 2015 - Jul 2016)**
+Acted as a full-stack developer managing PHP/Laravel, Angular/Bootstrap and the configuration of OpenWRT/DDWRT router firmware with FreeRadius servers.`,
     image: 'projects/italiahotspot.png',
     skills: ['angular', 'php', 'typescript', 'mysql', 'bootstrap', 'rxjs'],
     website: 'https://italiahotspot.it/landing/index.html',
@@ -148,8 +150,8 @@ The main technologies involved are the following. TypeScript using the Angular f
   {
     prefix: '👔 Work:',
     title: 'Consultant for Insolaria, developing a web application',
-    description:
-      'Developed a web portal for Public Administrations utilizing a Laravel backend, AngularJS frontend, and WordPress API integration.',
+    description: `**Web Developer (part-time) - Insolaria (Jan 2015 - Jul 2015)**
+Developed a web portal for Public Administrations utilizing a Laravel backend, AngularJS frontend, and WordPress API integration.`,
     image: 'projects/insolaria.png',
     skills: ['angular', 'php', 'typescript', 'mysql', 'bootstrap', 'laravel', 'oauth', 'rxjs'],
     date: 'Jan 2015 - Jul 2015',
