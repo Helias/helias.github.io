@@ -46,6 +46,8 @@
   - [Course page](https://web.dmi.unict.it/courses/lm-18/course-units?aa=127&ins=9799487) | [Course GitHub Organization](https://github.com/UNICT-Quality-Development/) | [Slides](https://slides.com/stefanoborzi/sqpd) | [Students Projects](https://unict-quality-development.github.io/git-catalogue/#/) | [Telegram](https://t.me/unict_sqpd)
 - "Quality Development", bachelor's course (academic years 2021/2022, 2022/2023, 2023/2024 and 2025/2026). Covers UNIX shell, Git/GitHub workflows, open-source engagement, Python, unit testing, code quality (SOLID), and CI/CD.
   - [Course GitHub Organization](https://github.com/UNICT-Quality-Development/) | [Slides](https://unict-quality-development.github.io/QualityDevelopment-slides/) | [Students Projects](https://unict-quality-development.github.io/git-catalogue/) | [Telegram](https://t.me/unict_qd)
+- "Secure Systems and Programmable Networks: Tools for the Future", multi-speaker bachelor's course (academic year 2024/2025). His lessons covered Git, GitHub, CI/CD with GitHub Actions, and fuzz testing a C++ project with libFuzzer.
+  - [Course page](https://web.dmi.unict.it/it/corsi/l-31/secure-systems-and-programmable-networks-tools-future) | [Course GitHub repository](https://github.com/UNICT-Quality-Development/fuzz-test-example) | [Slides](https://github.com/UNICT-Quality-Development/fuzz-test-example/tree/main/docs)
 
 ## Publications
 - [Publications](https://stefanoborzi.dev/#publications): Research focused on synthetic/deepfake audio detection and audio processing.
