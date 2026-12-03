@@ -178,7 +178,8 @@ const PaginationComponent = ({
           imageAlt={t(selectedProject.title)}
           imageClassName={imageBackground(selectedProject.customClass)}
         >
-          {selectedProject.date && (
+          {/* Descriptions start with the role and its dates. */}
+          {selectedProject.date && !selectedProject.description && (
             <p className="font-semibold text-gray-700">{selectedProject.date}</p>
           )}
           <ul className="flex flex-wrap gap-2">
