@@ -21,6 +21,7 @@ interface CourseInfo {
   slides?: string;
   studentProjects?: string;
   telegram?: string;
+  hideProjectsAndTelegram?: boolean;
   descriptionKey: string;
   topics: Topic[];
 }
@@ -49,6 +50,8 @@ const COURSES: CourseInfo[] = [
       },
     ],
     github: 'https://github.com/UNICT-Quality-Development/',
+    slides: 'https://slides.com/stefanoborzi/sqpd',
+    studentProjects: 'https://unict-quality-development.github.io/git-catalogue/#/',
     telegram: 'https://t.me/unict_sqpd',
     descriptionKey: 'teachings.sqpd.desc',
     topics: [
@@ -101,6 +104,7 @@ const COURSES: CourseInfo[] = [
     ],
     github: 'https://github.com/UNICT-Quality-Development/fuzz-test-example',
     slides: 'https://github.com/UNICT-Quality-Development/fuzz-test-example/tree/main/docs',
+    hideProjectsAndTelegram: true,
     descriptionKey: 'teachings.sssp.desc',
     topics: [
       { alt: 'Git', images: ['teachings/git.png'] },
@@ -115,6 +119,7 @@ const COURSES: CourseInfo[] = [
 
 function CourseContent({ course }: { course: CourseInfo }): JSX.Element {
   const { t } = useTranslation();
+  const linkClasses = course.hideProjectsAndTelegram ? 'col-span-2' : 'col-span-2 lg:col-span-1';
 
   return (
     <>
@@ -133,34 +138,38 @@ function CourseContent({ course }: { course: CourseInfo }): JSX.Element {
       <div className="mt-16 bg-gray-800 py-5 text-white text-xl text-center">
         <div className={navbarContainerClasses}>
           <div className="grid grid-cols-4 gap-y-2 items-center">
-            <div className="col-span-2 lg:col-span-1">
+            <div className={linkClasses}>
               <CourseLink
                 href={course.github}
                 icon={<i className="devicon-github-original align-middle mr-2 text-4xl"></i>}
                 text={t('teachings.link.github')}
               />
             </div>
-            <div className="col-span-2 lg:col-span-1">
+            <div className={linkClasses}>
               <CourseLink
                 href={course.slides}
                 icon={<DescriptionIcon sx={{ fontSize: 40 }} />}
                 text={t('teachings.link.slides')}
               />
             </div>
-            <div className="col-span-2 lg:col-span-1">
-              <CourseLink
-                href={course.studentProjects}
-                icon={<CodeIcon sx={{ fontSize: 40 }} />}
-                text={t('teachings.link.projects')}
-              />
-            </div>
-            <div className="col-span-2 lg:col-span-1">
-              <CourseLink
-                href={course.telegram}
-                icon={<TelegramIcon sx={{ fontSize: 40 }} className="text-sky-500 mx-2" />}
-                text={t('teachings.link.telegram')}
-              />
-            </div>
+            {!course.hideProjectsAndTelegram && (
+              <>
+                <div className={linkClasses}>
+                  <CourseLink
+                    href={course.studentProjects}
+                    icon={<CodeIcon sx={{ fontSize: 40 }} />}
+                    text={t('teachings.link.projects')}
+                  />
+                </div>
+                <div className={linkClasses}>
+                  <CourseLink
+                    href={course.telegram}
+                    icon={<TelegramIcon sx={{ fontSize: 40 }} className="text-sky-500 mx-2" />}
+                    text={t('teachings.link.telegram')}
+                  />
+                </div>
+              </>
+            )}
           </div>
         </div>
       </div>
