@@ -106,9 +106,9 @@ const en: Dictionary = {
   'teachings.link.projects': 'Students Projects',
   'teachings.link.telegram': 'Telegram',
   'teachings.sqpd.desc':
-    'The course covers topics such as UNIX Shell usage, version control with Git and GitHub workflows, open-source community engagement, Python programming, unit testing with pytest, end-to-end testing with Playwright, code quality principles (ex. SOLID, clean code), CI/CD pipelines with GitHub Actions, containerization with Docker and Docker Compose, and agentic engineering (ex. context management, skills and subagents, MCP, spec-driven development).',
+    'The course covers topics such as UNIX Shell usage, version control with Git and GitHub workflows, open-source community engagement, Python programming, unit testing with pytest, end-to-end testing with Playwright, code quality principles (e.g. SOLID, clean code), CI/CD pipelines with GitHub Actions, containerization with Docker and Docker Compose, and agentic engineering (e.g. context management, skills and subagents, MCP, spec-driven development).',
   'teachings.qd.desc':
-    'The course covers topics such as UNIX Shell usage, version control with Git and GitHub workflows, open-source community engagement, Python programming, unit testing, code quality principles (ex. SOLID), and Continuous Integration/Continuous Deployment (CI/CD) tools.',
+    'The course covers topics such as UNIX Shell usage, version control with Git and GitHub workflows, open-source community engagement, Python programming, unit testing, code quality principles (e.g. SOLID), and Continuous Integration/Continuous Deployment (CI/CD) tools.',
 
   'teachings.sssp.desc':
     'Part of a multi-speaker course on secure systems. My lessons covered version control with Git, GitHub collaboration (issues, pull requests, forks, GitHub Pages), CI/CD pipelines with GitHub Actions (builds, releases, secrets), and fuzz testing a C++ project with libFuzzer and AddressSanitizer, run in CI to catch crashes automatically.',
