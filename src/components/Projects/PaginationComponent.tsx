@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { ReactNode, useState } from 'react';
 import Select, {
   components,
   MultiValue,
@@ -40,6 +40,19 @@ const getProjectTitle = (project: ProjectProps): string => project.title;
 // Logos drawn for a dark background carry their colour as a bg-[#…] class in customClass.
 const imageBackground = (customClass?: string): string =>
   customClass?.match(/bg-\[#[0-9a-fA-F]+\]/)?.[0] ?? 'bg-white';
+
+// Renders the [label](url) links of a description; everything else stays plain text.
+const renderDescription = (text: string): ReactNode[] =>
+  text.split(/(\[[^\]]+\]\([^)]+\))/).map((part, index) => {
+    const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    return link ? (
+      <a key={index} href={link[2]} target="_blank" className="underline hover:text-black">
+        {link[1]}
+      </a>
+    ) : (
+      part
+    );
+  });
 
 const PaginationComponent = ({
   items,
@@ -165,9 +178,6 @@ const PaginationComponent = ({
           {selectedProject.date && (
             <p className="font-semibold text-gray-700">{selectedProject.date}</p>
           )}
-          {selectedProject.description && (
-            <p className="whitespace-pre-line">{t(selectedProject.description)}</p>
-          )}
           <ul className="flex flex-wrap gap-2">
             {selectedProject.skills.map((skill) => (
               <li
@@ -185,6 +195,11 @@ const PaginationComponent = ({
             website={selectedProject.website}
             className="mb-1"
           />
+          {selectedProject.description && (
+            <p className="whitespace-pre-line">
+              {renderDescription(t(selectedProject.description))}
+            </p>
+          )}
         </DetailDialog>
       )}
     </>

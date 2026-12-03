@@ -4,7 +4,8 @@ export const ProjectList: ProjectProps[] = [
   {
     prefix: '👔 Work:',
     title: 'Developed a software management application',
-    // description: 'description',
+    description: `I am working using TypeScript, Angular, Node.js, NX, NestJS, Tailwind, NgRx, .NET, and other modern technologies to help digitalize construction processes, build a more sustainable future, and combat the housing shortage in the Netherlands.
+Ensuring the maintainability of the project by implementing E2E tests through Playwright next to unit tests.`,
     image: 'projects/BAM.jpg',
     skills: [
       'typescript',
@@ -29,7 +30,13 @@ export const ProjectList: ProjectProps[] = [
   {
     prefix: '👔 Work:',
     title: 'Developed and maintained the FedEx rating application',
-    // description: 'description',
+    description: `Team Lead - FedEx (Jan 2023 - May 2025)
+I worked on the MAGR team, where I acted as Team Lead, and I was responsible for releasing [this international web application](https://www.fedex.com/en-us/online/rating.html).
+I led frontend development, overseeing feature implementation, release management, cross-team coordination, and was responsible for interviewing, hiring, and onboarding new developers in the team.
+
+Senior Programmer Analyst - FedEx (Jan 2021 - Dec 2022)
+I optimized Google Maps usage, reducing company costs and sharing my approach with other teams to enhance efficiency across departments. I also analyzed the application’s source map, removing unused packages from the production build and replacing outdated, non-treeshakable packages with modern alternatives, achieving a 33% reduction in application size. Additionally, I improved TypeScript code quality by examining the transpiled JavaScript, resulting in further size reductions and enhanced overall performance. I actively upgraded Angular to the latest version available whenever possible, ensuring the application remained up to date with the newest features and improvements.
+The main technologies involved are the following: TypeScript, Angular (v18+), NGRX, Redux, Software testing with Jasmine, Karma, A/B testing through Optimizely, Playwright & Cypress for e2e tests`,
     image: 'projects/FedEx_0.png',
     skills: [
       'typescript',
@@ -54,7 +61,8 @@ export const ProjectList: ProjectProps[] = [
   {
     prefix: '👔 Work:',
     title: 'Developed a web application for InfrontFinance (ex VWD)',
-    // description: 'description',
+    description: `I developed a FinTech platform, keeping the Angular framework version up to date. I removed all jQuery functions from the project, eliminating the dependency on the jQuery library by replacing them with built-in Angular features or native JavaScript alternatives.
+The main technologies involved are the following. TypeScript using the Angular framework and NGRX+Redux, writing unit tests using Jasmine/Karma, SASS/SCSS and the Bootstrap framework`,
     image: 'projects/vwd-group.png',
     skills: ['typescript', 'angular', 'ngrx', 'jasmine', 'karma', 'bootstrap', 'rxjs'],
     date: 'Jan 2020 - Dec 2020',
@@ -64,7 +72,8 @@ export const ProjectList: ProjectProps[] = [
   {
     prefix: '👔 Work:',
     title: 'Provided services as freelancer in Fiverr',
-    // description: 'description',
+    description:
+      '[Fiverr profile](https://www.fiverr.com/users/helias32/) - Managed end-to-end client communication, requirements gathering, and project scoping for various international software projects. Developed high-performance web scraping tools using Python and Node.js, alongside interactive Telegram chatbots and custom automation scripts. Delivered significant performance gains by refactoring existing codebases to improve application execution speed and maintainability. Consistently balanced technical development with the management of client expectations to deliver scalable, high-quality software solutions.',
     image: 'projects/fiverr.jpg',
     skills: [
       'angular',
@@ -84,7 +93,8 @@ export const ProjectList: ProjectProps[] = [
   {
     prefix: '👔 Work:',
     title: 'Software Management for NewTecna & ItaliaHotspot',
-    // description: 'description',
+    description:
+      'Served as an IT Consultant and Software Developer for company client NewTecna, overseeing the development of custom software management solutions. Engineered a robust backend using the PHP Laravel framework to provide a secure REST API. Developed the frontend as a Single-Page Application (SPA) using AngularJS to ensure a responsive user experience. Aligned software architecture with specific business goals for client NewTecna through targeted technical consultancy and full-stack development.',
     image: 'projects/newtecna.jpg',
     skills: ['typescript', 'angular', 'php', 'laravel', 'bootstrap', 'mysql', 'rxjs'],
     date: 'Mar 2018 - Oct 2019',
@@ -93,7 +103,8 @@ export const ProjectList: ProjectProps[] = [
   {
     prefix: '👔 Work:',
     title: 'Software management developed for Codice a Barre Italia & GirasoleEventi',
-    // description: 'description',
+    description:
+      'Developed a full-stack software management system featuring a Laravel-based REST API and an AngularJS single-page application - [Demo software management](https://www.youtube.com/watch?v=rXr_9CRw8lk)',
     image: 'projects/CodiceaBarreSM.jpg',
     skills: ['angular', 'typescript', 'php', 'laravel', 'bootstrap', 'mysql', 'rxjs'],
     demo: 'https://www.youtube.com/watch?v=rXr_9CRw8lk',
@@ -104,7 +115,8 @@ export const ProjectList: ProjectProps[] = [
   {
     prefix: '👔 Work:',
     title: 'Software management developed for PerdichizziGioiellerie',
-    // description: 'description',
+    description:
+      'Engineered a software management system featuring a Laravel RESTful API and an AngularJS single-page application.',
     image: 'projects/perdichizzi.png',
     skills: ['angular', 'typescript', 'php', 'laravel', 'bootstrap', 'mysql', 'rxjs'],
     date: 'Oct 2016 - Jul 2017',
@@ -114,7 +126,8 @@ export const ProjectList: ProjectProps[] = [
   {
     prefix: '👔 Work:',
     title: 'BarcodeDatabase, website for Codice a Barre Italia',
-    // description: 'description',
+    description:
+      'Built an e-commerce ([demo](http://161.97.105.183:8080/BarcodeDatabase/)) platform by integrating WordPress, WooCommerce, and the Telegram API with a custom PHP, Bootstrap, and jQuery frontend.',
     image: 'projects/BarcodeDatabase.png',
     skills: ['php', 'javascript', 'jquery', 'mysql', 'bootstrap'],
     demo: 'http://161.97.105.183:8080/BarcodeDatabase/index.php',
@@ -124,7 +137,8 @@ export const ProjectList: ProjectProps[] = [
     prefix: '👔 Work:',
     title:
       'Consultant for ItaliaHotspot, developing a web interface, RadiusServer interface and OpenWRT OS',
-    // description: 'description',
+    description:
+      'Acted as a full-stack developer managing PHP/Laravel, Angular/Bootstrap and the configuration of OpenWRT/DDWRT router firmware with FreeRadius servers.',
     image: 'projects/italiahotspot.png',
     skills: ['angular', 'php', 'typescript', 'mysql', 'bootstrap', 'rxjs'],
     website: 'https://italiahotspot.it/landing/index.html',
@@ -134,7 +148,8 @@ export const ProjectList: ProjectProps[] = [
   {
     prefix: '👔 Work:',
     title: 'Consultant for Insolaria, developing a web application',
-    // description: 'description',
+    description:
+      'Developed a web portal for Public Administrations utilizing a Laravel backend, AngularJS frontend, and WordPress API integration.',
     image: 'projects/insolaria.png',
     skills: ['angular', 'php', 'typescript', 'mysql', 'bootstrap', 'laravel', 'oauth', 'rxjs'],
     date: 'Jan 2015 - Jul 2015',
