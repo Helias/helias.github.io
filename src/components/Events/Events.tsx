@@ -99,8 +99,7 @@ const talks: TalkProps[] = [
     slides:
       'https://docs.google.com/presentation/d/1QAsu23wY42qw67ZuxogfAD5IqkigHKVR_bV4v1gsm6A/edit?usp=sharing',
     event: 'https://sites.google.com/view/mediaforensics2022/',
-    website:
-      'https://unict-dmi.github.io/saturday-morning-snippets/programma/storia-sistemi-operativi/',
+    website: 'https://unict-fake-audio.github.io/audio-datasets-overview/',
   },
   {
     image: 'events/history-SO.png',
