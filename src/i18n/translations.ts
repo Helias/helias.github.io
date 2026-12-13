@@ -72,7 +72,7 @@ const en: Dictionary = {
   'experience.codiceabarre-2016.desc':
     'Built a demo e-commerce platform integrating WordPress, WooCommerce and the Telegram API, with a custom PHP, Bootstrap and jQuery frontend.',
   'experience.italiahotspot-2015.desc':
-    'Full-stack developer working with PHP/Laravel and Angular/Bootstrap, and configuring OpenWRT/DD-WRT router firmware with FreeRADIUS servers.',
+    'Full-stack developer working with PHP/Laravel and AngularJS/Bootstrap, and configuring OpenWRT/DD-WRT router firmware with FreeRADIUS servers.',
   'experience.insolaria.desc':
     'Developed a web portal for public administrations with a Laravel backend, an AngularJS frontend and WordPress API integration.',
 
@@ -198,7 +198,7 @@ const it: Dictionary = {
   'experience.codiceabarre-2016.desc':
     'Ho realizzato una piattaforma e-commerce dimostrativa integrando WordPress, WooCommerce e le API di Telegram, con un frontend personalizzato in PHP, Bootstrap e jQuery.',
   'experience.italiahotspot-2015.desc':
-    'Ho lavorato come sviluppatore full-stack con PHP/Laravel e Angular/Bootstrap e ho configurato il firmware OpenWRT/DD-WRT dei router con server FreeRADIUS.',
+    'Ho lavorato come sviluppatore full-stack con PHP/Laravel e AngularJS/Bootstrap e ho configurato il firmware OpenWRT/DD-WRT dei router con server FreeRADIUS.',
   'experience.insolaria.desc':
     'Ho sviluppato un portale web per le pubbliche amministrazioni con backend Laravel, frontend AngularJS e integrazione delle API di WordPress.',
 

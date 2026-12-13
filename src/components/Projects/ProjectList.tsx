@@ -141,7 +141,7 @@ Built an e-commerce ([demo](http://161.97.105.183:8080/BarcodeDatabase/)) platfo
     title:
       'Consultant for ItaliaHotspot, developing a web interface, RadiusServer interface and OpenWRT OS',
     description: `**Web Developer (part-time) - ItaliaHotspot (Aug 2015 - Jul 2016)**
-Acted as a full-stack developer managing PHP/Laravel, Angular/Bootstrap and the configuration of OpenWRT/DDWRT router firmware with FreeRadius servers.`,
+Acted as a full-stack developer managing PHP/Laravel, AngularJS/Bootstrap and the configuration of OpenWRT/DDWRT router firmware with FreeRadius servers.`,
     image: 'projects/italiahotspot.png',
     skills: ['angular', 'php', 'typescript', 'mysql', 'bootstrap', 'rxjs'],
     website: 'https://italiahotspot.it/landing/index.html',
