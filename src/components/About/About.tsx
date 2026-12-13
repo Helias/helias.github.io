@@ -119,16 +119,9 @@ export default function About(): JSX.Element {
           <div className="mt-5 flex flex-wrap items-center justify-center gap-5">
             <a
               className="bg-gray-800 px-12 py-5 font-medium text-white hover:text-red-400"
-              href="StefanoBorzi-CV.pdf"
+              href="/StefanoBorzi-CV.pdf"
             >
               <DescriptionIcon fontSize="medium" className="align-bottom" /> {t('about.resume')}
-            </a>
-            <a
-              className="bg-gray-800 px-12 py-5 font-medium text-white hover:text-red-400"
-              href="StefanoBorzi-CV-Industry.pdf"
-            >
-              <DescriptionIcon fontSize="medium" className="align-bottom" />{' '}
-              {t('about.resumeIndustry')}
             </a>
           </div>
         </div>

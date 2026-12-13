@@ -43,8 +43,7 @@ const en: Dictionary = {
   'about.p4': "I'm really passionate about open source and Linux.",
   'about.p5':
     "I'm open to new freelance roles as an Angular frontend or full-stack developer, in the Amsterdam area or remote.",
-  'about.resume': 'Full Resume',
-  'about.resumeIndustry': 'Industry Resume',
+  'about.resume': 'Resume - CV',
 
   'about.tab.experience': 'Work Experience',
   'about.experience.present': 'Present',
@@ -169,8 +168,7 @@ const it: Dictionary = {
   'about.p4': 'Sono davvero appassionato di open source e Linux.',
   'about.p5':
     "Sono disponibile per nuovi incarichi da freelance come sviluppatore frontend Angular o full-stack, nell'area di Amsterdam o da remoto.",
-  'about.resume': 'Curriculum completo',
-  'about.resumeIndustry': 'Curriculum aziendale',
+  'about.resume': 'Curriculum - CV',
 
   'about.tab.experience': 'Esperienza lavorativa',
   'about.experience.present': 'Oggi',
